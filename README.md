@@ -1,12 +1,11 @@
-<!-- Keep the profile directory beside this file. The illustrations and looping banner are local. -->
 <a href="https://parmeetsingh.dev/"><img src="ParmeetCS.gif" width="100%" alt="Parmeet Singh · Machine Learning, AI and Data Science. Visit parmeetsingh.dev" /></a>
 
 <p align="center">
-  <a href="https://parmeetsingh.dev/"><strong>Portfolio ↗</strong></a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/parmeet-singh-1476662bb/"><strong>LinkedIn ↗</strong></a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://github.com/ParmeetCS?tab=repositories"><strong>Repositories ↗</strong></a>
+  <a href="https://parmeetsingh.dev/"><img height="29" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-CDF974?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMxMDBEMjAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMC41Ii8%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0LjUiIHJ5PSIxMC41Ii8%2BPHBhdGggZD0iTTIgMTJIMjJNNCA2LjVIMjBNNCAxNy41SDIwIi8%2BPC9nPjwvc3ZnPg%3D%3D" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/parmeet-singh-1476662bb/"><img height="29" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSIyLjQiIGZpbGw9IiNmZmYiLz48ZyBmaWxsPSIjMEE2NkMyIj48Y2lyY2xlIGN4PSI1LjQiIGN5PSI1LjMiIHI9IjIuMSIvPjxwYXRoIGQ9Ik0zLjYgOC45aDMuNnYxMS41SDMuNnpNOS41IDguOUgxM3YxLjZjLjYtMS4xIDEuOC0xLjkgMy41LTEuOSAzLjYgMCA0LjMgMi4zIDQuMyA1LjR2Ni40aC0zLjZ2LTUuN2MwLTEuNCAwLTMtMS45LTMtMS45IDAtMi4yIDEuNS0yLjIgMi45djUuOEg5LjV6Ii8%2BPC9nPjwvc3ZnPg%3D%3D" /></a>
+  &nbsp;
+  <a href="https://github.com/ParmeetCS?tab=repositories"><img height="29" alt="Repositories" src="https://img.shields.io/badge/Repositories-6236AC?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
 I'm a **Computer Science student** in India specializing in **AI and Data Science**. I build search and recommendation tools in Python, practice algorithms in C++ and am looking for an **ML internship**.
