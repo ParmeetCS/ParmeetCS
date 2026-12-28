@@ -1,5 +1,5 @@
 <!-- Keep the profile directory beside this file. The illustrations and looping banner are local. -->
-<a href="https://parmeetsingh.dev/"><img src="profile/ParmeetCS.gif" width="100%" alt="Parmeet Singh · Machine Learning, AI and Data Science. Visit parmeetsingh.dev" /></a>
+<a href="https://parmeetsingh.dev/"><img src="ParmeetCS.gif" width="100%" alt="Parmeet Singh · Machine Learning, AI and Data Science. Visit parmeetsingh.dev" /></a>
 
 <p align="center">
   <a href="https://parmeetsingh.dev/"><strong>Portfolio ↗</strong></a>
@@ -14,12 +14,12 @@ I'm a **Computer Science student** in India specializing in **AI and Data Scienc
 ## Selected projects
 
 <p align="center">
-  <a href="https://github.com/ParmeetCS/RAG_Research_Paper_Analyzer"><img width="402" alt="Research paper analyzer · Ask follow-up questions about PDFs with RAG and Chroma" src="profile/papers.png" /></a>
-  <a href="https://github.com/ParmeetCS/Recommendation-ebay_api"><img width="402" alt="eBay product recommender · Find similar listings with TF-IDF and cosine similarity" src="profile/ebay.png" /></a>
+  <a href="https://github.com/ParmeetCS/RAG_Research_Paper_Analyzer"><img width="402" alt="Research paper analyzer · Ask follow-up questions about PDFs with RAG and Chroma" src="papers.png" /></a>
+  <a href="https://github.com/ParmeetCS/Recommendation-ebay_api"><img width="402" alt="eBay product recommender · Find similar listings with TF-IDF and cosine similarity" src="ebay.png" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ParmeetCS/ml-pipeline-startup-analysis"><img width="402" alt="Startup outcome predictor · Classify startup outcomes with scikit-learn and Flask" src="profile/startups.png" /></a>
-  <a href="https://github.com/ParmeetCS/Keras_Customer_Churn"><img width="402" alt="Customer churn predictor · Estimate churn probabilities with Keras and TensorFlow" src="profile/churn.png" /></a>
+  <a href="https://github.com/ParmeetCS/ml-pipeline-startup-analysis"><img width="402" alt="Startup outcome predictor · Classify startup outcomes with scikit-learn and Flask" src="startups.png" /></a>
+  <a href="https://github.com/ParmeetCS/Keras_Customer_Churn"><img width="402" alt="Customer churn predictor · Estimate churn probabilities with Keras and TensorFlow" src="churn.png" /></a>
 </p>
 
 <details>
